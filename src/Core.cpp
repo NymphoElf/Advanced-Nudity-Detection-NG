@@ -765,9 +765,9 @@ UINT8 Randomizer(INT8 MinRoll, INT8 MaxRoll) {
 	
 	std::random_device RandomEngine;
 	std::mt19937_64 gen(RandomEngine());
-	std::uniform_int_distribution<int> Result(MinRoll, MaxRoll);
+	std::uniform_int_distribution<UINT8> Result(MinRoll, MaxRoll);
 	
-	return (UINT8)Result(gen);
+	return Result(gen);
 }
 
 UINT8 GetRandomizedModesty(RE::Actor* akActor, bool IsPlayer) {
