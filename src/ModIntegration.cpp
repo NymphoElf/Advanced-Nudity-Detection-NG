@@ -4,8 +4,6 @@
 #include "APIs/ArousalAPI.h"
 
 void CheckMods() {
-	//RE::TESDataHandler* DataHandler = RE::TESDataHandler::GetSingleton();
-
 	const RE::TESFile* RosaRoundBottom = GameDataHandler->LookupLoadedModByName("RosaFollower.esp");
 	const RE::TESFile* Sexlab = GameDataHandler->LookupLoadedModByName("SexLab.esm");
 	const RE::TESFile* SLSFR = GameDataHandler->LookupLoadedLightModByName("SLSF Reloaded.esp");
@@ -158,7 +156,7 @@ namespace ModAPI {
 		}
 
 		bool DisableNakedCommentsWhilePublicWhore() {
-			return API ? API->APIGetConfigBool(20) : false;
+			return API ? API->APIGetConfigBool(SLSFR_API::DisableNakedCommentsWhilePublicWhore) : false;
 		}
 
 		bool GetIsPublicWhore() {

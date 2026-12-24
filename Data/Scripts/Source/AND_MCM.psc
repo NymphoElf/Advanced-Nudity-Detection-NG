@@ -1045,45 +1045,45 @@ Event OnPageReset(string page)
 			EndIf
 			
 			If WornKeywordList[AssFlashRiskLow]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsLow_Male] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsLow_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskLow' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRisk]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOdds_Male] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOdds_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRisk' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskHigh]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsHigh_Male] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsHigh_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskHigh' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskExtreme]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsExtreme_Male] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsExtreme_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskExtreme' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskUltra]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsUltra_Male] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsUltra_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskUltra' keyword without also having an Ass Curtain keyword.", Logger.Config)
@@ -1094,45 +1094,45 @@ Event OnPageReset(string page)
 			EndIf
 			
 			If WornKeywordList[PelvicFlashRiskLow]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsLow_Male] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsLow_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRiskLow' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRisk]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOdds_Male] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOdds_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRisk' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskHigh]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsHigh_Male] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsHigh_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRisk' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskExtreme]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsExtreme_Male] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsExtreme_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashExtreme' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskUltra]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsUltra_Male] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsUltra_Male] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRiskUltra' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
@@ -1194,45 +1194,45 @@ Event OnPageReset(string page)
 			EndIf
 			
 			If WornKeywordList[AssFlashRiskLow]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsLow] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsLow] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskLow' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRisk]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOdds] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOdds] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRisk' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskHigh]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsHigh] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsHigh] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskHigh' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskExtreme]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsExtreme] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsExtreme] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskExtreme' keyword without also having an Ass Curtain keyword.", Logger.Config)
 					AddTextOption("$AssText", "0%")
 				EndIf
 			ElseIf WornKeywordList[AssFlashRiskUltra]
-				If WornKeywordList[AssCurtain]
+				If WornKeywordList[AssCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$AssText", FlashOdds[AssCurtainOddsUltra] as String + "%")
-				ElseIf WornKeywordList[AssCurtainT]
+				ElseIf WornKeywordList[AssCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$AssText", FlashOdds[TransparentAssCurtainOddsUltra] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'AssFlashRiskUltra' keyword without also having an Ass Curtain keyword.", Logger.Config)
@@ -1243,45 +1243,45 @@ Event OnPageReset(string page)
 			EndIf
 			
 			If WornKeywordList[PelvicFlashRiskLow] 
-				If WornKeywordList[PelvicCurtain] 
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsLow] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT] 
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsLow] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRiskLow' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRisk] 
-				If WornKeywordList[PelvicCurtain] 
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOdds] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT] 
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOdds] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRisk' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskHigh] 
-				If WornKeywordList[PelvicCurtain] 
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsHigh] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT] 
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsHigh] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRisk' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskExtreme] 
-				If WornKeywordList[PelvicCurtain] 
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsExtreme] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT] 
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsExtreme] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashExtreme' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
 					AddTextOption("$PelvicText", "0%")
 				EndIf
 			ElseIf WornKeywordList[PelvicFlashRiskUltra]
-				If WornKeywordList[PelvicCurtain]
+				If WornKeywordList[PelvicCurtain] || WornKeywordList[Miniskirt]
 					AddTextOption("$PelvicText", FlashOdds[PelvicCurtainOddsUltra] as String + "%")
-				ElseIf WornKeywordList[PelvicCurtainT]
+				ElseIf WornKeywordList[PelvicCurtainT] || WornKeywordList[MiniskirtT]
 					AddTextOption("$PelvicText", FlashOdds[TransparentPelvicCurtainOddsUltra] as String + "%")
 				Else
 					AND_Logger.FastLog("<MCM> [Flashing States Page] Player has 'PelvicFlashRiskUltra' keyword without also having a Pelvic Curtain keyword.", Logger.Config)
