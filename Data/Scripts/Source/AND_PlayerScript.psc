@@ -7,6 +7,7 @@ AND_MotionTimer Property MotionClock Auto
 AND_MCM Property Config Auto
 AND_ModEventListener Property ModEventListener Auto
 AND_Logger Property Logger Auto
+AND_Modesty_Manager Property ModestyManager Auto
 
 Actor Property PlayerRef Auto
 
@@ -132,6 +133,7 @@ Event OnUpdateGameTime()
 	AND_Logger.FastLog("<Player Script> [OnUpdateGameTime] Update Game Time Triggered.")
 	
 	AND_Core.DiceRoll()
+	ModestyManager.ModestyUpdate()
 	
 	Int EventHandle = ModEvent.Create("AdvancedNudityDetectionUpdate")
 	ModEvent.Send(EventHandle)

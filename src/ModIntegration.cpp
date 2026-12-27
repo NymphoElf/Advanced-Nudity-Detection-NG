@@ -12,7 +12,7 @@ void CheckMods() {
 
 	if (RosaRoundBottom) {
 		InstalledMods::RosaRoundBottom = true;
-		Rosa = RE::TESForm::LookupByEditorID<RE::Actor>("Rosa");
+		Rosa = RE::TESForm::LookupByID<RE::Actor>(RosaRoundBottom->GetFormID(0x8EC4));
 		Log("<C++ ModIntegration> [CheckMods] RosaFollower.esp FOUND", Logger::LogType::Core, Logger::LoggingLevel::critical);
 	}
 	else {

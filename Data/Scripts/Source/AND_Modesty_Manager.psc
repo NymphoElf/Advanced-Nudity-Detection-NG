@@ -24,12 +24,11 @@ EndEvent
 
 Function Startup()
 	Utility.Wait(5.0)
-	RegisterForUpdateGameTime(1.0)
 	AND_Logger.FastLog("<Modesty Manager> [Startup] - Startup Complete", Logger.PlayerModesty, Logger.CRITICAL)
 EndFunction
 
-Event OnUpdateGameTime()
-	AND_Logger.FastLog("<Modesty Manager> [OnUpdateGameTime] - START")
+Function ModestyUpdate()
+	AND_Logger.FastLog("<Modesty Manager> [ModestyUpdate] - START")
 	
 	If Config.ConfigBoolOptions[Config.PlayerStrictRules] == True
 		Int[] Result = SKSEStrictModesty()
@@ -62,8 +61,8 @@ Event OnUpdateGameTime()
 	
 	ProcessAllNPCModesty()
 	
-	AND_Logger.FastLog("<Modesty Manager> [OnUpdateGameTime] - END")
-EndEvent
+	AND_Logger.FastLog("<Modesty Manager> [ModestyUpdate] - END")
+EndFunction
 
 Function ModestyAlert(Int ModestyType, Bool IsRankUpgrade, Int NewRank)
 	String MessageText = ""
