@@ -55,12 +55,12 @@ void ForEachReferenceInRange(RE::TESObjectREFR* origin, float radius, std::funct
 }
 
 std::vector<RE::Actor*> GetActorsInRadiusOfPlayer(float radius) {
-	Log("<C++ ActorScanner> [GetActorsInRadiusOfPlayer] Gathering Actors. Radius is " + std::to_string(radius));
+	Log("<C++ NPCScanner> [GetActorsInRadiusOfPlayer] Gathering Actors. Radius is " + std::to_string(radius));
 
 	std::vector<RE::Actor*> nearbyActors;
 
 	if (!Player || !Player->parentCell) {
-		Log("<C++ ActorScanner> [GetActorsInRadiusOfPlayer] Warning: Source (Player or Player's Parent Cell) is null", Logger::LogType::Core, Logger::LoggingLevel::warning);
+		Log("<C++ NPCScanner> [GetActorsInRadiusOfPlayer] Warning: Source (Player or Player's Parent Cell) is null", Logger::LogType::Core, Logger::LoggingLevel::warning);
 		return nearbyActors;
 	}
 
@@ -72,7 +72,7 @@ std::vector<RE::Actor*> GetActorsInRadiusOfPlayer(float radius) {
 		return RE::BSContainer::ForEachResult::kContinue;
 		});
 
-	Log("<C++ ActorScanner> [GetActorsInRadiusOfPlayer] Finished Gathering Actors. Sending " + std::to_string((UINT16)nearbyActors.size()) + " actors to be processed!");
+	Log("<C++ NPCScanner> [GetActorsInRadiusOfPlayer] Finished Gathering Actors. Sending " + std::to_string((UINT16)nearbyActors.size()) + " actors to be processed!");
 
 	return nearbyActors;
 }
